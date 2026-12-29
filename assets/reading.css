@@ -1,0 +1,5 @@
+/* Plain HTML fallback when scripts are off. */
+.finder, .filters, .result-header, .save, .save-link, .progressbox, .done, [data-print], .navtoggle, #saved #empty {display:none!important}
+.read-only-links{display:flex;flex-wrap:wrap;gap:16px;padding-block:16px;font-weight:700}
+.actline:empty {margin:0}
+@media(min-width:961px){.read-only-links{display:none}}
