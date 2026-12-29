@@ -212,8 +212,8 @@
         if(!choices.length){
           const p=document.createElement('p');p.textContent='No matching guide. Try “Wi-Fi”, “offline” or a brand name.';box.appendChild(p);
         }
-        choices.slice(0,5).forEach(c=>result(c.title,c.url||'/guides/'+c.slug));
-        result('Browse all guides','/guides');
+        choices.slice(0,5).forEach(c=>result(c.title,c.url||'/guide/'+c.slug));
+        result('Browse all guides','/guide');
         box.hidden=false;
         status.textContent=choices.length?('Showing '+Math.min(choices.length,5)+(choices.length===1?' suggestion':' suggestions')):'Check search results below.';
       }
@@ -221,7 +221,7 @@
       field.addEventListener('focus',()=>{if(field.value.trim())show();});
       form.addEventListener('submit',e=>{
         e.preventDefault();
-        if(!field.value.trim()){location.assign('/guides');return;}
+        if(!field.value.trim()){location.assign('/guide');return;}
         show();
         const links=$$('a',box);
         if(links.length===2) location.assign(links[0].href);
