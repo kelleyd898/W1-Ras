@@ -479,3 +479,5 @@ progress::-webkit-progress-value{background:var(--teal);border-radius:5px}
 
 .together{white-space:nowrap}
 @media print{.read .byline>a{display:none}}
+
+.dropmenu a[aria-current="page"]{background:var(--hint);color:var(--teal);font-weight:700}

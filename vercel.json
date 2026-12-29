@@ -1,0 +1,466 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "",
+  "outputDirectory": "public",
+  "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; img-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'self'"
+        }
+      ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/guide",
+      "destination": "/guide/index.html"
+    },
+    {
+      "source": "/guides",
+      "destination": "/guides/index.html"
+    },
+    {
+      "source": "/about",
+      "destination": "/about/index.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/contact/index.html"
+    },
+    {
+      "source": "/disclaimer",
+      "destination": "/disclaimer/index.html"
+    },
+    {
+      "source": "/editorial",
+      "destination": "/editorial/index.html"
+    },
+    {
+      "source": "/guides/brother-wifi",
+      "destination": "/guides/brother-wifi/index.html"
+    },
+    {
+      "source": "/guides/canon-wifi",
+      "destination": "/guides/canon-wifi/index.html"
+    },
+    {
+      "source": "/guides/connect-printer-to-wifi",
+      "destination": "/guides/connect-printer-to-wifi/index.html"
+    },
+    {
+      "source": "/guides/epson-wifi",
+      "destination": "/guides/epson-wifi/index.html"
+    },
+    {
+      "source": "/guides/faded-print",
+      "destination": "/guides/faded-print/index.html"
+    },
+    {
+      "source": "/guides/hp-wifi",
+      "destination": "/guides/hp-wifi/index.html"
+    },
+    {
+      "source": "/guides/mac-printer",
+      "destination": "/guides/mac-printer/index.html"
+    },
+    {
+      "source": "/guides/new-printer-setup",
+      "destination": "/guides/new-printer-setup/index.html"
+    },
+    {
+      "source": "/guides/new-router",
+      "destination": "/guides/new-router/index.html"
+    },
+    {
+      "source": "/guides/not-printing",
+      "destination": "/guides/not-printing/index.html"
+    },
+    {
+      "source": "/guides/paper-jam",
+      "destination": "/guides/paper-jam/index.html"
+    },
+    {
+      "source": "/guides/print-and-scan",
+      "destination": "/guides/print-and-scan/index.html"
+    },
+    {
+      "source": "/guides/print-from-phone",
+      "destination": "/guides/print-from-phone/index.html"
+    },
+    {
+      "source": "/guides/printer-offline",
+      "destination": "/guides/printer-offline/index.html"
+    },
+    {
+      "source": "/guides/scan-mac",
+      "destination": "/guides/scan-mac/index.html"
+    },
+    {
+      "source": "/guides/scan-windows",
+      "destination": "/guides/scan-windows/index.html"
+    },
+    {
+      "source": "/guides/stuck-print-queue",
+      "destination": "/guides/stuck-print-queue/index.html"
+    },
+    {
+      "source": "/guides/windows-printer",
+      "destination": "/guides/windows-printer/index.html"
+    },
+    {
+      "source": "/privacy",
+      "destination": "/privacy/index.html"
+    },
+    {
+      "source": "/saved",
+      "destination": "/saved/index.html"
+    },
+    {
+      "source": "/terms",
+      "destination": "/terms/index.html"
+    },
+    {
+      "source": "/test-page",
+      "destination": "/test-page/index.html"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/about.html",
+      "destination": "/about",
+      "permanent": false
+    },
+    {
+      "source": "/contact.html",
+      "destination": "/contact",
+      "permanent": false
+    },
+    {
+      "source": "/disclaimer.html",
+      "destination": "/disclaimer",
+      "permanent": false
+    },
+    {
+      "source": "/editorial.html",
+      "destination": "/editorial",
+      "permanent": false
+    },
+    {
+      "source": "/guide.html",
+      "destination": "/guide",
+      "permanent": false
+    },
+    {
+      "source": "/guide/brother-wifi",
+      "destination": "/guides/brother-wifi",
+      "permanent": false
+    },
+    {
+      "source": "/guide/brother-wifi.html",
+      "destination": "/guides/brother-wifi",
+      "permanent": false
+    },
+    {
+      "source": "/guide/canon-wifi",
+      "destination": "/guides/canon-wifi",
+      "permanent": false
+    },
+    {
+      "source": "/guide/canon-wifi.html",
+      "destination": "/guides/canon-wifi",
+      "permanent": false
+    },
+    {
+      "source": "/guide/connect-printer-to-wifi",
+      "destination": "/guides/connect-printer-to-wifi",
+      "permanent": false
+    },
+    {
+      "source": "/guide/connect-printer-to-wifi.html",
+      "destination": "/guides/connect-printer-to-wifi",
+      "permanent": false
+    },
+    {
+      "source": "/guide/epson-wifi",
+      "destination": "/guides/epson-wifi",
+      "permanent": false
+    },
+    {
+      "source": "/guide/epson-wifi.html",
+      "destination": "/guides/epson-wifi",
+      "permanent": false
+    },
+    {
+      "source": "/guide/faded-print",
+      "destination": "/guides/faded-print",
+      "permanent": false
+    },
+    {
+      "source": "/guide/faded-print.html",
+      "destination": "/guides/faded-print",
+      "permanent": false
+    },
+    {
+      "source": "/guide/hp-wifi",
+      "destination": "/guides/hp-wifi",
+      "permanent": false
+    },
+    {
+      "source": "/guide/hp-wifi.html",
+      "destination": "/guides/hp-wifi",
+      "permanent": false
+    },
+    {
+      "source": "/guide/mac-printer",
+      "destination": "/guides/mac-printer",
+      "permanent": false
+    },
+    {
+      "source": "/guide/mac-printer.html",
+      "destination": "/guides/mac-printer",
+      "permanent": false
+    },
+    {
+      "source": "/guide/new-printer-setup",
+      "destination": "/guides/new-printer-setup",
+      "permanent": false
+    },
+    {
+      "source": "/guide/new-printer-setup.html",
+      "destination": "/guides/new-printer-setup",
+      "permanent": false
+    },
+    {
+      "source": "/guide/new-router",
+      "destination": "/guides/new-router",
+      "permanent": false
+    },
+    {
+      "source": "/guide/new-router.html",
+      "destination": "/guides/new-router",
+      "permanent": false
+    },
+    {
+      "source": "/guide/not-printing",
+      "destination": "/guides/not-printing",
+      "permanent": false
+    },
+    {
+      "source": "/guide/not-printing.html",
+      "destination": "/guides/not-printing",
+      "permanent": false
+    },
+    {
+      "source": "/guide/paper-jam",
+      "destination": "/guides/paper-jam",
+      "permanent": false
+    },
+    {
+      "source": "/guide/paper-jam.html",
+      "destination": "/guides/paper-jam",
+      "permanent": false
+    },
+    {
+      "source": "/guide/print-and-scan",
+      "destination": "/guides/print-and-scan",
+      "permanent": false
+    },
+    {
+      "source": "/guide/print-and-scan.html",
+      "destination": "/guides/print-and-scan",
+      "permanent": false
+    },
+    {
+      "source": "/guide/print-from-phone",
+      "destination": "/guides/print-from-phone",
+      "permanent": false
+    },
+    {
+      "source": "/guide/print-from-phone.html",
+      "destination": "/guides/print-from-phone",
+      "permanent": false
+    },
+    {
+      "source": "/guide/printer-offline",
+      "destination": "/guides/printer-offline",
+      "permanent": false
+    },
+    {
+      "source": "/guide/printer-offline.html",
+      "destination": "/guides/printer-offline",
+      "permanent": false
+    },
+    {
+      "source": "/guide/scan-mac",
+      "destination": "/guides/scan-mac",
+      "permanent": false
+    },
+    {
+      "source": "/guide/scan-mac.html",
+      "destination": "/guides/scan-mac",
+      "permanent": false
+    },
+    {
+      "source": "/guide/scan-windows",
+      "destination": "/guides/scan-windows",
+      "permanent": false
+    },
+    {
+      "source": "/guide/scan-windows.html",
+      "destination": "/guides/scan-windows",
+      "permanent": false
+    },
+    {
+      "source": "/guide/stuck-print-queue",
+      "destination": "/guides/stuck-print-queue",
+      "permanent": false
+    },
+    {
+      "source": "/guide/stuck-print-queue.html",
+      "destination": "/guides/stuck-print-queue",
+      "permanent": false
+    },
+    {
+      "source": "/guide/windows-printer",
+      "destination": "/guides/windows-printer",
+      "permanent": false
+    },
+    {
+      "source": "/guide/windows-printer.html",
+      "destination": "/guides/windows-printer",
+      "permanent": false
+    },
+    {
+      "source": "/guides.html",
+      "destination": "/guides",
+      "permanent": false
+    },
+    {
+      "source": "/guides/brother-wifi.html",
+      "destination": "/guides/brother-wifi",
+      "permanent": false
+    },
+    {
+      "source": "/guides/canon-wifi.html",
+      "destination": "/guides/canon-wifi",
+      "permanent": false
+    },
+    {
+      "source": "/guides/connect-printer-to-wifi.html",
+      "destination": "/guides/connect-printer-to-wifi",
+      "permanent": false
+    },
+    {
+      "source": "/guides/epson-wifi.html",
+      "destination": "/guides/epson-wifi",
+      "permanent": false
+    },
+    {
+      "source": "/guides/faded-print.html",
+      "destination": "/guides/faded-print",
+      "permanent": false
+    },
+    {
+      "source": "/guides/hp-wifi.html",
+      "destination": "/guides/hp-wifi",
+      "permanent": false
+    },
+    {
+      "source": "/guides/mac-printer.html",
+      "destination": "/guides/mac-printer",
+      "permanent": false
+    },
+    {
+      "source": "/guides/new-printer-setup.html",
+      "destination": "/guides/new-printer-setup",
+      "permanent": false
+    },
+    {
+      "source": "/guides/new-router.html",
+      "destination": "/guides/new-router",
+      "permanent": false
+    },
+    {
+      "source": "/guides/not-printing.html",
+      "destination": "/guides/not-printing",
+      "permanent": false
+    },
+    {
+      "source": "/guides/paper-jam.html",
+      "destination": "/guides/paper-jam",
+      "permanent": false
+    },
+    {
+      "source": "/guides/print-and-scan.html",
+      "destination": "/guides/print-and-scan",
+      "permanent": false
+    },
+    {
+      "source": "/guides/print-from-phone.html",
+      "destination": "/guides/print-from-phone",
+      "permanent": false
+    },
+    {
+      "source": "/guides/printer-offline.html",
+      "destination": "/guides/printer-offline",
+      "permanent": false
+    },
+    {
+      "source": "/guides/scan-mac.html",
+      "destination": "/guides/scan-mac",
+      "permanent": false
+    },
+    {
+      "source": "/guides/scan-windows.html",
+      "destination": "/guides/scan-windows",
+      "permanent": false
+    },
+    {
+      "source": "/guides/stuck-print-queue.html",
+      "destination": "/guides/stuck-print-queue",
+      "permanent": false
+    },
+    {
+      "source": "/guides/windows-printer.html",
+      "destination": "/guides/windows-printer",
+      "permanent": false
+    },
+    {
+      "source": "/privacy.html",
+      "destination": "/privacy",
+      "permanent": false
+    },
+    {
+      "source": "/saved.html",
+      "destination": "/saved",
+      "permanent": false
+    },
+    {
+      "source": "/terms.html",
+      "destination": "/terms",
+      "permanent": false
+    },
+    {
+      "source": "/test-page.html",
+      "destination": "/test-page",
+      "permanent": false
+    }
+  ]
+}
